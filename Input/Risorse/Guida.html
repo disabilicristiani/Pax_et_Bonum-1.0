@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pax et Bonum - Guida</title>
+<style>
+  /* Stesso ordine di RisolutoreFontPdf: ET Book, poi Cardo, poi Segoe UI. */
+  @font-face { font-family:"PB ET Book"; src:url("Font/ETBook-Regular.ttf") format("truetype"); font-weight:normal; font-style:normal; }
+  @font-face { font-family:"PB ET Book"; src:url("Font/ETBook-Bold.ttf") format("truetype"); font-weight:bold; font-style:normal; }
+  @font-face { font-family:"PB ET Book"; src:url("Font/ETBook-Italic.ttf") format("truetype"); font-weight:normal; font-style:italic; }
+  @font-face { font-family:"PB Cardo"; src:url("Font/Cardo-Regular.ttf") format("truetype"); font-weight:normal; font-style:normal; }
+  @font-face { font-family:"PB Cardo"; src:url("Font/Cardo-Bold.ttf") format("truetype"); font-weight:bold; font-style:normal; }
+  @font-face { font-family:"PB Cardo"; src:url("Font/Cardo-Italic.ttf") format("truetype"); font-weight:normal; font-style:italic; }
+  body { margin:0; background:#102042; color:#fff; font:19px/1.6 "PB ET Book", "PB Cardo", "Segoe UI", sans-serif; }
+  main { max-width:820px; margin:0 auto; padding:24px; }
+  h1, h2, h3, a { color:#deb850; }
+  h1 { text-align:center; margin-bottom:0; }
+  h2 { border-bottom:1px solid #deb850; padding-bottom:4px; margin-top:48px; }
+  nav { text-align:center; margin:16px 0; }
+  nav a { margin:0 10px; }
+  img { display:block; max-width:100%; max-height:80vh; width:auto; height:auto; margin:16px auto; border:1px solid #deb850; border-radius:6px; }
+  table { border-collapse:collapse; width:100%; }
+  td, th { border:1px solid #46619c; padding:6px 10px; text-align:left; }
+  kbd { font-family:inherit; background:#fff; color:#000; border-radius:4px; padding:0 6px; font-size:.85em; }
+</style>
+</head>
+<body>
+<main>
+
+<section id="inizio">
+  <h1>Pax et Bonum</h1>
+  <p style="text-align:center"><em>Guida rapida</em></p>
+  <nav><a href="#estrai">Estrai</a><a href="#estratti">Numeri estratti</a><a href="#impostazioni">Impostazioni</a></nav>
+  <p>Il programma aiuta a pregare in suffragio delle Anime Sante del Purgatorio:
+     90 numeri, ciascuno con la sua intenzione. Premi <kbd>F1</kbd> in una finestra
+     per aprire la parte di guida che la riguarda.</p>
+</section>
+
+<section id="estrai">
+  <h2>La finestra Estrai</h2>
+  <img src="img/estrai.png" alt="La finestra Estrai">
+  <ul>
+    <li><b>ESTRAI</b> (<kbd>Ctrl</kbd>+<kbd>E</kbd>) sorteggia un numero, apre la griglia e legge l'intenzione.</li>
+    <li>Sotto il pulsante vedi quanti suffragi rimangono.</li>
+    <li>L'<b>ingranaggio</b> in basso a destra (<kbd>Ctrl</kbd>+<kbd>M</kbd>) apre le Impostazioni.</li>
+  </ul>
+</section>
+
+<section id="estratti">
+  <h2>La finestra dei numeri estratti</h2>
+  <img src="img/estratti.png" alt="La griglia dei numeri">
+  <p>I numeri già suffragati sono segnati con il monogramma di Cristo ☧.
+     Puoi anche cliccare un numero ancora libero per sceglierlo tu.</p>
+  <table>
+    <tr><th>Pulsante</th><th>Cosa fa</th><th>Tasti</th></tr>
+    <tr><td>Suffraga / Ferma</td><td>Estrae un numero dopo l'altro, lasciando il tempo di pregare</td><td><kbd>Ctrl</kbd>+<kbd>S</kbd> o <kbd>Spazio</kbd></td></tr>
+    <tr><td>S. Rosario</td><td>Avvia, mette in pausa o riprende il Rosario</td><td><kbd>Ctrl</kbd>+<kbd>R</kbd></td></tr>
+    <tr><td>Quadrato (stop)</td><td>Ferma il Rosario</td><td><kbd>Ctrl</kbd>+<kbd>T</kbd></td></tr>
+    <tr><td>Esporta</td><td>Crea un PDF sul Desktop</td><td><kbd>Ctrl</kbd>+<kbd>P</kbd></td></tr>
+    <tr><td>Reset</td><td>Azzera le estrazioni, dopo una conferma</td><td><kbd>Ctrl</kbd>+<kbd>A</kbd></td></tr>
+  </table>
+  <h3>Santo Rosario</h3>
+  <img src="img/rosario.png" alt="Il Santo Rosario">
+  <p>Si recitano i Misteri del giorno. Il testo segue la voce e al posto della griglia
+     compaiono le illustrazioni. A finestra ingrandita, se c'è spazio, a destra si vede la corona.
+     Durante il Rosario <kbd>Spazio</kbd> mette in pausa e riprende.</p>
+  <p><b>Se Suffraga o S. Rosario sono grigi:</b> controlla che il parlato non sia disattivato
+     e che il volume di Windows non sia muto o a zero.</p>
+</section>
+
+<section id="impostazioni">
+  <h2>La finestra Impostazioni</h2>
+  <img src="img/impostazioni.png" alt="Le Impostazioni">
+  <ul>
+    <li><b>Preghiere:</b> scegli quali mostrare. L'eterno riposo è sempre attivo.
+        Nel suffragio automatico le pause si sommano: 12 secondi (L'eterno riposo),
+        21 (Preziosissimo Sangue), 7 (Gesù, Maria vi amo).</li>
+    <li><b>Parlato:</b> scegli la voce italiana, ascoltala con <b>Prova</b> oppure disattivala.</li>
+    <li><b>Scaling:</b> ingrandisce l'interfaccia. Il programma si riavvia subito
+        e devi confermare entro 10 secondi, altrimenti torna come prima.</li>
+    <li><b>Stile Scene dei Misteri:</b> sceglie le illustrazioni del Rosario.</li>
+    <li><b>Reset:</b> ricomincia dal principio, dopo una conferma.</li>
+    <li><b>OK</b> salva le scelte, <b>Annulla</b> le scarta (Scaling e Reset hanno effetto subito).</li>
+    <li><b>?</b> apre questa guida, <b>i</b> le informazioni sul programma.</li>
+  </ul>
+</section>
+
+<p style="text-align:center; margin-top:48px"><em>Fate del bene e pregate</em></p>
+</main>
+</body>
+</html>
