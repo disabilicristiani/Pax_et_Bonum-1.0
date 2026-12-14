@@ -999,14 +999,14 @@ namespace Input
             "Ave, o Maria, piena di Grazia,\n" +
             "il Signore è con Te.\n" +
             "Tu sei Benedetta fra le donne\n" +
-            "e Benedetto è il Frutto del Tuo seno, Gesù.\n" +
+            "e Benedetto è il Frutto del Tuo Seno, Gesù.\n" +
             "Santa Maria, Madre di Dio,\n" +
             "prega per noi peccatori,\n" +
-            "adesso e nell'ora della nostra morte.\n" +
+            "adesso, e nell'ora della nostra morte.\n" +
             "Amen.";
 
         private const string GloriaAlPadre =
-            "Gloria al Padre e al Figlio e allo Spirito Santo.\n" +
+            "Gloria al Padre, e al Figlio, e allo Spirito Santo.\n" +
             "Come era nel principio, e ora e sempre,\n" +
             "nei secoli dei secoli.\n" +
             "Amen.";
@@ -1016,7 +1016,7 @@ namespace Input
             "porta in Cielo tutte le anime, specialmente le più bisognose della Tua Misericordia.";
 
         private const string EternoRiposo =
-            "L'eterno riposo dona loro, o Signore, e splenda ad essi la Luce perpetua. Riposino in pace. Amen.";
+            "L'Eterno Riposo dona loro, o Signore, e splenda ad essi la Luce Perpetua. Riposino in Pace. Amen.";
 
         private const string SalveRegina =
             "Salve, o Regina, Madre di Misericordia,\n" +
@@ -1027,7 +1027,7 @@ namespace Input
             "Orsù dunque, Avvocata nostra,\n" +
             "rivolgi a noi gli Occhi Tuoi Misericordiosi.\n" +
             "E mostraci, dopo questo esilio, Gesù,\n" +
-            "il Frutto Benedetto del Tuo seno.\n" +
+            "il Frutto Benedetto del Tuo Seno.\n" +
             "O Clemente, o Pia, o Dolce Vergine Maria!\n" +
             "Amen.";
 
@@ -1117,7 +1117,7 @@ namespace Input
             "e Tu, Principe della Milizia Celeste,\n" +
             "con il Potere che Ti viene da Dio,\n" +
             "incatena nell'inferno satana e gli spiriti maligni,\n" +
-            "che si aggirano per il mondo per far perdere le anime.\n" +
+            "che si aggirano per il mondo per far perdere le Anime.\n" +
             "Amen.";
 
         // Orazione finale, al termine del Rosario.
@@ -1189,7 +1189,7 @@ namespace Input
                 int granoGrosso = PosAnello + i * 11;
 
                 Aggiungi(
-                    $"Contempliamo il {Ordinali[i]} mistero {serie.Singolare}: {m.Nome}. Virtù da meditare: {virtu}.",
+                    $"Contempliamo il {Ordinali[i]} Mistero {serie.Singolare}: {m.Nome}. Virtù da meditare: {virtu}.",
                     PausaPrimaMeditazioneMs,
                     $"{i + 1}° mistero {serie.Singolare}",
                     m.Nome,

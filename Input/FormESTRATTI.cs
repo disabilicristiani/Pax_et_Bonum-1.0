@@ -67,7 +67,7 @@ namespace Listbox
         private static float FontEstrazioneSizeBase => 18F * ZoomApp.Fattore;
         private static float FontEternoCorsivoBase => 19F * ZoomApp.Fattore;
         private static float FontNumeroSizeBase => 14F * ZoomApp.Fattore;
-        private const string FraseEternoRiposo = "L'eterno riposo dona loro, o Signore, e splenda ad essi la Luce perpetua. Riposino in pace. Amen. ";
+        private const string FraseEternoRiposo = "L'Eterno Riposo dona loro, o Signore, e splenda ad essi la Luce Perpetua. Riposino in Pace. Amen. ";
 
         // Preghiera dell'offerta del Preziosissimo Sangue, mostrata sotto
         // "L'eterno riposo..." (stessa fascia blu). Il testo va a capo da
