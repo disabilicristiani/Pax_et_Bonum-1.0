@@ -82,7 +82,7 @@ namespace Listbox
         // Terza preghiera selezionabile nelle Impostazioni (fascia sotto
         // quella del Preziosissimo Sangue).
         private const string TestoPreghieraGesuMaria =
-            "Gesù, Maria vi amo, salvate anime. Amen.";
+            "Gesù, Maria, Vi amo, salvate Anime. Amen.";
         private static float FontBottoniSizeBase => 11F * ZoomApp.Fattore;
 
         // Margine laterale (scala base) del testo delle fasce blu,

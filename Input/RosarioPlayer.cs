@@ -780,7 +780,7 @@ namespace Input
                 "non rifiutare la propria Croce anzi abbracciarLa Quale Grazia di Salvezza e di Gloria futura, coscienti che chi vuol salvare la propria vita la perderà"
             }),
 
-            new Mistero("La crocifissione e morte di Gesù", new[]
+            new Mistero("La Crocifissione e morte di Gesù", new[]
             {
                 "la Salvezza delle anime e il perdono dei nemici",
                 "Conformità a Gesù Crocifisso",
@@ -910,26 +910,26 @@ namespace Input
 
         private const string InvocazioneSpiritoSanto =
             "Vieni, Santo Spirito,\n" +
-            "manda a noi dal cielo\n" +
-            "un raggio della tua luce.\n" +
+            "manda a noi dal Cielo\n" +
+            "un raggio della Tua Luce.\n" +
             "\n" +
-            "Vieni, padre dei poveri,\n" +
-            "vieni; datore dei doni,\n" +
-            "vieni, luce dei cuori.\n" +
+            "Vieni, Padre dei poveri,\n" +
+            "vieni; Datore dei Doni,\n" +
+            "vieni, Luce dei cuori.\n" +
             "\n" +
             "Consolatore perfetto,\n" +
-            "ospite dolce dell'anima,\n" +
+            "ospite dolce dell'Anima,\n" +
             "dolcissimo sollievo.\n" +
             "\n" +
             "Nella fatica, riposo,\n" +
             "nella calura, riparo,\n" +
             "nel pianto, conforto.\n" +
             "\n" +
-            "O luce beatissima,\n" +
+            "O Luce Beatissima,\n" +
             "invadi nell'intimo\n" +
-            "il cuore dei tuoi fedeli.\n" +
+            "il cuore dei Tuoi fedeli.\n" +
             "\n" +
-            "Senza la tua forza,\n" +
+            "Senza la Tua Forza,\n" +
             "nulla è nell'uomo,\n" +
             "nulla senza colpa.\n" +
             "\n" +
@@ -939,15 +939,15 @@ namespace Input
             "\n" +
             "Piega ciò che è rigido,\n" +
             "scalda ciò che è gelido,\n" +
-            "raddrizza ciò ch'è sviato.\n" +
+            "raddrizza ciò che è sviato.\n" +
             "\n" +
-            "Dona ai tuoi fedeli\n" +
-            "che solo in te confidano\n" +
-            "i tuoi santi doni.\n" +
+            "Dona ai Tuoi fedeli\n" +
+            "che solo in Te confidano\n" +
+            "i Tuoi Santi Doni.\n" +
             "\n" +
-            "Dona virtù e premio,\n" +
-            "dona morte santa,\n" +
-            "dona gioia eterna. Amen.";
+            "Dona Virtù e Premio,\n" +
+            "dona morte Santa,\n" +
+            "dona Gioia Eterna. Amen.";
 
         private const string Credo =
             "Credo in un solo Dio, Padre Onnipotente,\n" +
@@ -1013,7 +1013,7 @@ namespace Input
 
         private const string Giaculatoria =
             "Gesù mio, perdona le nostre colpe, preservaci dal fuoco dell'inferno, " +
-            "porta in Cielo tutte le anime, specialmente le più bisognose della Tua Misericordia.";
+            "porta in Cielo tutte le Anime, specialmente le più bisognose della Tua Misericordia.";
 
         private const string EternoRiposo =
             "L'Eterno Riposo dona loro, o Signore, e splenda ad essi la Luce Perpetua. Riposino in Pace. Amen.";
@@ -1102,13 +1102,13 @@ namespace Input
             "Regina della Pace, prega per noi.",
             "Agnello di Dio, che togli i peccati del mondo, perdonaci, o Signore.",
             "Agnello di Dio, che togli i peccati del mondo, ascoltaci, o Signore.",
-            "Agnello di Dio, che togli i peccati del mondo, abbi pietà di noi."
+            "Agnello di Dio, che togli i peccati del mondo, abbi Pietà di noi."
         };
 
         // Versetto e risposta a chiusura delle Litanie.
         private const string LitanieVersetto =
             "Prega per noi, Santa Madre di Dio.\n" +
-            "Affinché siamo fatti degni delle promesse di Cristo.";
+            "Affinché siamo fatti degni delle Promesse di Cristo.";
 
         private const string PreghieraSanMichele =
             "San Michele Arcangelo, difendici nella lotta:\n" +
@@ -1123,7 +1123,7 @@ namespace Input
         // Orazione finale, al termine del Rosario.
         private const string OrazioneFinale =
             "Preghiamo.\n" +
-            "Concedi ai Tuoi fedeli, Signore Dio nostro, di godere sempre la salute del corpo e dello spirito, per la Gloriosa Intercessione di Maria Santissima, sempre Vergine, salvaci dai mali che ora ci rattristano e guidaci alla Gioia senza fine.\n" +
+            "Concedi ai Tuoi fedeli, Signore Dio nostro, di godere sempre la salute del corpo e dello Spirito, per la Gloriosa Intercessione di Maria Santissima, sempre Vergine, salvaci dai mali che ora ci rattristano e guidaci alla Gioia senza fine.\n" +
             "Per Cristo nostro Signore.\n" +
             "Amen.";
 

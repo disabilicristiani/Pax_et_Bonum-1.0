@@ -103,7 +103,7 @@ namespace Input
             checkBox_gesuMaria.Name = "checkBox_gesuMaria";
             checkBox_gesuMaria.Size = new Size(392, 31);
             checkBox_gesuMaria.TabIndex = 3;
-            checkBox_gesuMaria.Text = "Gesù, Maria vi amo: pausa di 7 secondi";
+            checkBox_gesuMaria.Text = "Gesù, Maria, Vi amo: pausa di 7 secondi";
             checkBox_gesuMaria.UseVisualStyleBackColor = true;
             checkBox_gesuMaria.CheckedChanged += checkBox_preghiera_CheckedChanged;
             // 
